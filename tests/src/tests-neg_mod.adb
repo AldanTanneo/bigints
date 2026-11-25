@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Neg_Mod is
    use U256s;
 

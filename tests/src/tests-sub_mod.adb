@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Sub_Mod is
    A : constant U256 :=
      U256s.From_Hex ("1a2472fde50286541d97ca6a3592dd75beb9c9646e40c511b82496cfc3926956");

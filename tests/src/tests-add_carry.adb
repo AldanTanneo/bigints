@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Add_Carry is
    use U256s;
 

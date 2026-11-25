@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Sqrt is
    use U256s;
 

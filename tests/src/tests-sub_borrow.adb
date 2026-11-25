@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Sub_Borrow is
    use U256s;
 

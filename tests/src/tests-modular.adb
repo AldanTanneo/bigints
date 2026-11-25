@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 with Bigints.Modular;
 
 procedure Tests.Modular is

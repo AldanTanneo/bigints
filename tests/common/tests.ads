@@ -2,6 +2,7 @@ pragma Warnings (GNAT, Off, "no entities of * are referenced");
 pragma Warnings (GNAT, Off, "unit * is not referenced");
 pragma Warnings (GNAT, Off, "use clause for package * has no effect");
 pragma Warnings (GNAT, Off, "*useless assignment to *, value *");
+pragma Ignore_Pragma (Alire_Test);
 
 with Ada.Environment_Variables;
 with Ada.Numerics.Big_Numbers.Big_Integers; use Ada.Numerics.Big_Numbers.Big_Integers;

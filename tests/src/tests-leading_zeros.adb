@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Leading_Zeros is
    use U256s;
 

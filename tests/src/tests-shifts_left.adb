@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Shifts_Left is
    use U256s;
 

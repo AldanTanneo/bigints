@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 with Ada.Text_IO;          use Ada.Text_IO;
 with Bigints.Const_Choice; use Bigints.Const_Choice;
 

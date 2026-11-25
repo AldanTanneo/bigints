@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Mul_Limb is
    A, B     : U256;
    ResCarry : U256s.Uint_Carry;

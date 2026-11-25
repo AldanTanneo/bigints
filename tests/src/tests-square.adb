@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Square is
    use U256s;
 

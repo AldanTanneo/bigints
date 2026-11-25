@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Mul_Mod is
    use F25519;
 

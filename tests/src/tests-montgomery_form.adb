@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 with Bigints.F25519;
 
 procedure Tests.Montgomery_Form is

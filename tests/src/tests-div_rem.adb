@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Div_Rem is
    use U256s;
 

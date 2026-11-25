@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Inv_Mod is
    use F25519;
 

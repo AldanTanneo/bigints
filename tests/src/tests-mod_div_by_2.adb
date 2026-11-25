@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Mod_Div_By_2 is
    use F25519;
 

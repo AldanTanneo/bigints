@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Bit_Vartime is
    use U256s;
 

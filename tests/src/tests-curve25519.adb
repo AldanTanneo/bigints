@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 with Bigints.Const_Choice; use Bigints.Const_Choice;
 
 procedure Tests.Curve25519 is

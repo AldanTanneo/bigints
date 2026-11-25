@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.From_Hex is
    A : constant String := "1234567890abcdef";
    B : constant String := "1000000000000000_0000000000000000";

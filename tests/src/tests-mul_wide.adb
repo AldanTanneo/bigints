@@ -1,3 +1,5 @@
+pragma Alire_Test;
+
 procedure Tests.Mul_Wide is
    use U256s;
 
