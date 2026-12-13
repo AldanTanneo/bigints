@@ -82,7 +82,6 @@ is
      Global     => null,
      Import,
      Convention => Intrinsic,
-     Static,
      Inline_Always;
 
    function Shift_Right (Value : U32; Amount : Natural) return U32
@@ -92,7 +91,6 @@ is
      Global     => null,
      Import,
      Convention => Intrinsic,
-     Static,
      Inline_Always;
 
    function Leading_Zeros (Value : U64) return Natural
@@ -122,7 +120,6 @@ is
      Global     => null,
      Import,
      Convention => Intrinsic,
-     Static,
      Inline_Always;
 
    function Shift_Right (Value : U64; Amount : Natural) return U64
@@ -132,7 +129,6 @@ is
      Global     => null,
      Import,
      Convention => Intrinsic,
-     Static,
      Inline_Always;
 
    function Shift_Left (Value : U128; Amount : Natural) return U128
@@ -142,7 +138,6 @@ is
      Global     => null,
      Import,
      Convention => Intrinsic,
-     Static,
      Inline_Always;
 
    function Shift_Right (Value : U128; Amount : Natural) return U128
@@ -152,7 +147,6 @@ is
      Global     => null,
      Import,
      Convention => Intrinsic,
-     Static,
      Inline_Always;
 
    type Tuple is record

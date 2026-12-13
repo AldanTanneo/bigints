@@ -32,6 +32,7 @@ project Bigints is
          ,"--no-inlining"
          ,"--no-loop-unrolling"
          ,"--checks-as-errors=on"
+         ,"--level=3"
       );
    end Prove;
 

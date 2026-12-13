@@ -24,7 +24,7 @@ jobs:
           version: "nightly"
       - run: alr --color=always build --validation
       - run: alr --color=always with gnatprove
-      - run: alr gnatprove --warnings=error --level=4
+      - run: alr gnatprove --warnings=error --level=3
       - run: cat ./obj/validation/gnatprove/gnatprove.out
   test:
     strategy:
